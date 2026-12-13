@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VANTAGE — Engagement-Ranked Social Research</title>
+  <style>
+    :root { --bg: #0b0f19; --card: #131a2a; --text: #e2e8f0; --muted: #94a3b8; --accent: #f59e0b; --border: #243047; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 880px; margin: 0 auto; }
+    header { margin-bottom: 2.5rem; border-bottom: 1px solid var(--border); padding-bottom: 1.5rem; }
+    .badge { display: inline-block; background: rgba(245,158,11,0.15); color: var(--accent); padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; margin-bottom: 0.75rem; }
+    h1 { font-size: 2.25rem; margin-bottom: 0.5rem; }
+    .subtitle { color: var(--muted); font-size: 1.1rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.25rem; margin: 2rem 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; }
+    .card h2 { font-size: 1.1rem; color: var(--accent); margin-bottom: 0.5rem; }
+    ul { padding-left: 1.25rem; color: var(--muted); }
+    li { margin-bottom: 0.4rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+    .tag { background: #1e293b; border: 1px solid var(--border); padding: 0.25rem 0.65rem; border-radius: 6px; font-size: 0.85rem; }
+    .btn { display: inline-block; margin-top: 1.5rem; background: var(--accent); color: #0b0f19; font-weight: 700; text-decoration: none; padding: 0.75rem 1.4rem; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">MULTI-SOURCE RESEARCH ENGINE</span>
+      <h1>VANTAGE</h1>
+      <p class="subtitle">Python CLI that concurrently queries Reddit, Hacker News, GitHub &amp; Dev.to, ranks results by real community engagement (not SEO), and generates Markdown/HTML research briefs.</p>
+    </header>
+    <div class="grid">
+      <div class="card">
+        <h2>Key Features</h2>
+        <ul>
+          <li>Concurrent querying across Reddit, Hacker News, GitHub &amp; Dev.to</li>
+          <li>Engagement-based ranking (upvotes, points, stars, reactions)</li>
+          <li>Generates clean Markdown &amp; HTML research briefs</li>
+          <li>Zero API keys required out of the box</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Tech Stack</h2>
+        <p style="color: var(--muted);">Built for fast, reliable, concurrent social research from the terminal.</p>
+        <div class="tags">
+          <span class="tag">Python 3.11+</span>
+          <span class="tag">Async / Concurrent I/O</span>
+          <span class="tag">CLI</span>
+          <span class="tag">Pytest</span>
+          <span class="tag">Ruff</span>
+        </div>
+      </div>
+    </div>
+    <a class="btn" href="https://github.com/Punith2412/VANTAGE">View Repository on GitHub &rarr;</a>
+  </div>
+</body>
+</html>
