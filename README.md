@@ -2,6 +2,7 @@
 
 **Engagement-ranked social research.**  
 Reddit upvotes · Hacker News points · GitHub stars · Dev.to reactions — scored by real attention, not SEO.
+**Live Demo:** [https://vantage-7jym.onrender.com/](https://vantage-7jym.onrender.com/)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Punith2412/VANTAGE/b04ad6bcdf9a6d0f01ebda7848f949d75bc6e103/vantage/docs/vantage-banner.svg" alt="Vantage – Engagement-ranked social research" width="720" />
